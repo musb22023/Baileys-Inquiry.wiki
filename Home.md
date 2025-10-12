@@ -1,17 +1,17 @@
 # Inquiry Focus
 
-The focus of my inquiry is ....
-I would like to propose an outcome that ....
+The focus of my inquiry is about plastic and even just general pollution
+I would like to propose an outcome that helps people to produce less plastic or even gas waste
 
-My main theme of the inquiry was .... and this prompted these questions....
+My main theme of the inquiry was how can we reduce the amount of plastic that is produced each year by each person, and this prompted these questions: "How exactly can we reduce the amount of plastic that every person is producing/leaving around each day?", "What kind of site can help people to be motivated to litter less?", "Why don't some people put their rubbish in the bin?"
 
 # My research
 
-To answer these questions
-[Table with queston, Resources listed, quotes]
+To answer these questions 
+
 
 # Analysis
-What I learned from my research was ....
+What I learned from my research was 
 One opinion was & this was shared by and backed up by ...
 
 # Proposal
