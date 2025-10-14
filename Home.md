@@ -5,10 +5,10 @@ I would like to propose an outcome that helps people to produce less plastic or 
 
 My main theme of the inquiry was how can we reduce the amount of plastic that is produced each year by each person, and this prompted these questions: "How exactly can we reduce the amount of plastic that every person is producing/leaving around each day?", "What kind of site can help people to be motivated to litter less?", "Why don't some people put their rubbish in the bin?"
 
-# My research
+# My research 
 
 To answer these questions 
-
+I am doing some research on the questions.
 
 # Analysis
 What I learned from my research was 
