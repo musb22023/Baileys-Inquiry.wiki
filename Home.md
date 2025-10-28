@@ -14,8 +14,8 @@ I am doing some research on the questions.
 What I learned from my research was 
 One opinion was & this was shared by and backed up by ...
 
-# Proposal
-What it is, who would use it, how
+# Proposal 
+What it is, who would use it, how would it be used?
 Does anything similar exist and what might you do to change or adapt or develop
 
 ## How this proposal answers or addresses the challenges I found in my research
